@@ -1,0 +1,64 @@
+<section id="booking" class="section">
+    <h2>Booking Fasilitas</h2>
+
+    <!-- Kalender Booking -->
+    <div class="booking-calendar">
+        <div class="calendar-header">
+            <h3 id="calendar-title">Desember 2024</h3>
+            <div class="calendar-nav">
+                <button id="prev-month">< Sebelumnya</button>
+                <button id="next-month">Berikutnya ></button>
+            </div>
+        </div>
+        <div class="calendar-days">
+            <div class="day-header">Min</div>
+            <div class="day-header">Sen</div>
+            <div class="day-header">Sel</div>
+            <div class="day-header">Rab</div>
+            <div class="day-header">Kam</div>
+            <div class="day-header">Jum</div>
+            <div class="day-header">Sab</div>
+            <!-- Tanggal akan diisi oleh JavaScript -->
+            <div id="calendar-dates"></div>
+        </div>
+    </div>
+
+    <!-- Form Booking -->
+    <div class="contact-form" style="margin-top: 30px;">
+        <h3>Pesan Fasilitas</h3>
+        <form id="bookingForm">
+            <label>Nama Lengkap *</label>
+            <input type="text" name="name" required>
+
+            <label>Nama Perusahaan *</label>
+            <input type="text" name="company" required>
+
+            <label>Email *</label>
+            <input type="email" name="email" required>
+
+            <label>WhatsApp (628...) *</label>
+            <input type="text" name="wa" required>
+
+            <label>Fasilitas yang Dipesan</label>
+            <select name="facility">
+                <option value="Tangki 2000 Ton">Tangki 2000 Ton</option>
+                <option value="Tangki 3000 Ton">Tangki 3000 Ton</option>
+                <option value="Tangki 5000 Ton">Tangki 5000 Ton</option>
+                <option value="Loading Station">Loading/Unloading Station</option>
+                <option value="Timbangan 70 Ton">Timbangan 70 Ton</option>
+                <option value="Dermaga">Dermaga</option>
+            </select>
+
+            <label>Tanggal Mulai *</label>
+            <input type="date" name="start" required>
+
+            <label>Tanggal Selesai *</label>
+            <input type="date" name="end" required>
+
+            <label>Pesan Tambahan</label>
+            <textarea name="message" rows="3"></textarea>
+
+            <button type="submit" class="submit-btn">Kirim Permintaan</button>
+        </form>
+    </div>
+</section>
